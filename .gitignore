@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 输出/cache目录
+codeact/output/
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 环境
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
